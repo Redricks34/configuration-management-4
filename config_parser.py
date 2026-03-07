@@ -11,7 +11,7 @@ from xml.dom import minidom
 # Значения: числа | массивы
 # Объявление: (define имя значение);
 # Вычисление (постфикс): ?(...)
-# Операции: + - * / mod() min()
+# Операции
 
 GRAMMAR = r"""
     start: statement*
